@@ -106,10 +106,6 @@ h2 { font-size:clamp(32px,4vw,48px); line-height:1.05; letter-spacing:-.04em; ma
 .person-body { padding:20px 22px 24px; }
 .person-body h3 { margin:0; font-size:20px; }
 .person-body p { margin:5px 0 0; color:var(--green-700); font-size:13px; font-weight:700; }
-.directors { margin-top:25px; display:grid; grid-template-columns:1fr 1fr; gap:15px; }
-.director { padding:20px; border-radius:18px; background:var(--green-100); }
-.director strong { display:block; font-size:18px; }
-.director span { color:var(--muted); font-size:13px; }
 .cta { padding:72px 0; background:linear-gradient(135deg,#dff4db,#f7fbf5); }
 .cta-box { display:flex; justify-content:space-between; align-items:center; gap:30px; }
 .cta h2 { max-width:650px; }
@@ -127,24 +123,13 @@ footer { padding:25px 0; background:#032c1e; color:#a8c2b5; font-size:12px; }
   section { padding:65px 0; }
   h1 { font-size:46px; }
   .hero-stat { grid-template-columns:1fr; }
-  .directors { grid-template-columns:1fr; }
   .cta-box { align-items:flex-start; flex-direction:column; }
 }
 
-.board-section { background:#fff; }
-.board-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-.board-card { display:flex; gap:22px; align-items:center; padding:30px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(135deg,#fff,#f2f9f2); box-shadow:0 10px 30px rgba(6,59,39,.06); }
-.board-number { width:54px; height:54px; flex:0 0 54px; display:grid; place-items:center; border-radius:16px; background:var(--green-900); color:#fff; font-weight:800; }
-.board-card h3 { margin:0; font-size:24px; letter-spacing:-.03em; }
-.board-card p { margin:2px 0; color:var(--green-700); font-weight:750; }
-.board-card span { color:var(--muted); font-size:13px; }
 .contact-box { text-align:right; }
 .contact-label { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--green-800); font-weight:800; }
 .contact-email { display:block; margin-top:4px; font-size:17px; font-weight:800; color:var(--green-900); }
 .footer-inner { justify-content:center; text-align:center; }
-@media (max-width:900px) {
-  .board-grid { grid-template-columns:1fr; }
-}
 @media (max-width:600px) {
   .contact-box { text-align:left; }
 }
@@ -171,7 +156,7 @@ footer { padding:25px 0; background:#032c1e; color:#a8c2b5; font-size:12px; }
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#business">Business</a>
-      <a href="#board">Board</a><a href="#team">Team</a>
+      <a href="#team">Team</a>
     </nav>
   </div>
 </header>
@@ -254,41 +239,11 @@ footer { padding:25px 0; background:#032c1e; color:#a8c2b5; font-size:12px; }
   </div>
 </section>
 
-<section id="board" class="board-section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker">Board of directors</div>
-        <h2>Leadership at the board level.</h2>
-      </div>
-      <p class="lead">The company profile identifies Mr. Sachin Kumar and Mr. Gobind Awla as the company's promoters and directors, with backgrounds in agriculture and agro-based industries.</p>
-    </div>
-    <div class="board-grid">
-      <article class="board-card">
-        <div class="board-number">01</div>
-        <div>
-          <h3>Sachin Kumar</h3>
-          <p>Director</p>
-          <span>Post Graduate · Age 47</span>
-        </div>
-      </article>
-      <article class="board-card">
-        <div class="board-number">02</div>
-        <div>
-          <h3>Gobind Awla</h3>
-          <p>Director</p>
-          <span>Post Graduate · Age 24</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section id="team">
   <div class="container">
     <div class="section-head">
       <div><div class="kicker">Management & team</div><h2>People behind the operation.</h2></div>
-      <p class="lead">The company profile identifies Sachin Kumar and Gobind Awla as promoters and directors, with experience in agriculture and agro-based industries.</p>
+      <p class="lead">A management team runs day-to-day baling, supply and customer operations across the company's operating regions.</p>
     </div>
 <div class="team" style="margin-top:30px">
       <article class="person-card">
